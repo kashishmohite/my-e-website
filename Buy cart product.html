@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Place Order</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: url("WhatsApp Image 2025-07-17 at 8.06.23 AM.jpeg") center/cover no-repeat;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      top: 0;
+      left: 0;
+      opacity: 0.6;
+      width: 100%;
+      height: 100%;
+      background-color: rgb(255, 253, 253);
+      z-index: -1;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 800px;
+      margin: 40px auto;
+      background: #fff;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+    }
+
+    h1 {
+      text-align: center;
+      color: #333;
+      margin-bottom: 25px;
+    }
+
+    h2 {
+      color: #222;
+      border-bottom: 2px solid #007bff;
+      padding-bottom: 5px;
+      margin-bottom: 15px;
+    }
+
+    /* 🌟 LANDSCAPE PRODUCT CARD STYLE */
+    .order-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 20px;
+      background: #f9fafc;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+      padding: 15px;
+      margin-bottom: 20px;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .order-item:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 18px rgba(0, 0, 0, 0.08);
+    }
+
+    .order-item img {
+      width: 160px;
+      height: 190px;
+      border-radius: 10px;
+      object-fit: cover;
+      flex-shrink: 0;
+    }
+
+    .order-details {
+      flex: 1;
+    }
+
+    .order-details h3 {
+      margin: 0;
+      font-size: 18px;
+      color: #111;
+    }
+
+    .order-details p {
+      margin: 4px 0;
+      color: #555;
+      font-size: 15px;
+    }
+
+    .order-details h6 {
+      color: #777;
+      font-size: 13px;
+      margin-top: 8px;
+      line-height: 1.4;
+    }
+
+    .price-tag {
+      margin-top: 10px;
+      font-weight: bold;
+      color: #e91e63;
+      font-size: 17px;
+    }
+
+    .total {
+      text-align: right;
+      font-size: 18px;
+      color: #e91e63;
+      margin-top: 10px;
+      font-weight: bold;
+    }
+
+    form input {
+      display: block;
+      width: 100%;
+      padding: 10px;
+      margin: 8px 0;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      font-size: 14px;
+    }
+
+    .payment-options {
+      margin-left: 10px;
+      line-height: 1.8;
+    }
+
+    .btn {
+      display: block;
+      width: 100%;
+      background: linear-gradient(90deg, #007bff, #00a2ff);
+      color: #fff;
+      font-size: 20px;
+      padding: 12px;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      text-decoration: none;
+      text-align: center;
+      transition: 0.3s;
+      font-weight: bold;
+    }
+
+    .btn:hover {
+      background: linear-gradient(90deg, #0056b3, #0077cc);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Place Your Order</h1>
+
+    <!-- Order Summary -->
+    <div class="section">
+      <h2>Order Summary</h2>
+
+      <div class="order-item">
+        <img src="pictures\Kurti1.jpg" alt="product">
+        <div class="order-details">
+          <h3>Attractive Kurti For Womens</h3>
+          <p>Qty: 1</p>
+          <p class="price-tag">Price: ₹599</p>
+          <h6>Lorem ipsum dolor sit amet consectetur adipisicing elit.
+            Cupiditate ex officiis eius fugiat aperiam culpa incidunt molestiae!
+            Iusto cum consectetur officia? Aspernatur, error reiciendis.
+            Accusamus ullam eius libero animi temporibus.</h6>
+        </div>
+      </div>
+
+      <div class="order-item">
+        <img src="pictures\Kurtis1.jpg" alt="product">
+        <div class="order-details">
+          <h3>Elegant Designer Attractive Kurti</h3>
+          <p>Qty: 1</p>
+          <p class="price-tag">Price: ₹499</p>
+          <h6>Lorem ipsum dolor sit amet consectetur adipisicing elit.
+            Sequi laboriosam accusamus, dicta vitae iusto temporibus
+            maxime aspernatur harum illum ex.</h6>
+        </div>
+      </div>
+
+      <div class="total">
+        <strong>Total: ₹1090</strong>
+      </div>
+    </div>
+
+    <!-- Shipping Details -->
+    <div class="section">
+      <h2>Shipping Address</h2>
+      <form id="orderForm">
+        <input type="text" placeholder="Full Name" required>
+        <input type="text" placeholder="Mobile Number" required>
+        <input type="text" placeholder="Address Line 1" required>
+        <input type="text" placeholder="City" required>
+        <input type="text" placeholder="State" required>
+        <input type="text" placeholder="Pincode" required>
+      </form>
+    </div>
+
+    <!-- Payment Options -->
+    <div class="section">
+      <h2>Payment Method</h2>
+      <div class="payment-options">
+        <label><input type="radio" name="payment" checked> Cash on Delivery</label><br>
+        <label><input type="radio" name="payment"> Credit/Debit Card</label><br>
+        <label><input type="radio" name="payment"> UPI / Wallet</label>
+      </div>
+    </div>
+
+    <!-- Place Order Button -->
+    <a href="orderplaced.html" class="btn">Place Order</a>
+  </div>
+</body>
+</html>

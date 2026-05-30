@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HOME PAGE</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+.navbar {
+  height: 80px;
+  background-color: rgb(228, 217, 217);
+  display: flex;
+  align-items: center;
+  padding: 0 15px;
+}
+.nav-left {
+  flex: 0;
+}
+.nav-center {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex: 1;
+  justify-content: center;
+}
+.nav-logo {
+  height: 80px;
+  width: 100px;
+}
+.logo {
+  background-image: url("WhatsApp_Image_2025-07-17_at_8.06.23_AM-removebg-preview.png");
+  background-size: cover;
+  background-position: center;
+  height: 80px;
+  width: 100px;
+  border-radius: 25%;
+}
+.border {
+  border: 2px solid transparent;
+}
+.border:hover {
+  border: 2px solid white;
+}
+.nav-search {
+  display: flex;
+  align-items: center;
+  background-color: white;
+  border-radius: 5px;
+  overflow: hidden;
+  width: 480px;
+}
+.nav-search input {
+  border: none;
+  padding: 8px;
+  flex: 1;
+  outline: none;
+}
+.search-btn {
+  background-color: orange;
+  border: none;
+  padding: 8px 12px;
+  cursor: pointer;
+  color: white;
+}
+ .log-ico{
+    color: rgb(153, 0, 255);
+    text-shadow: 2px;
+    border: 2px solid transparent;
+ }
+ .log-ico a{  
+    text-decoration: none;
+    color: rgb(55, 4, 240);
+     border: 2px solid white;
+     text-align: center;
+ }
+.nav-icons {
+  display: flex;
+  gap: 10px;             
+  align-items: center;
+  justify-content: flex-end;
+  font-size: 20px;
+  color: rgb(0, 0, 0);
+  cursor: pointer;
+}
+.nav-icons i:hover {
+  color: red;
+}
+.nav-icon a {
+  direction: none;
+  color: black;
+}
+.hero-section{
+  background-image: url("NEW\ STYLE.png");
+  background-size: cover;
+  height: 189px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+}
+.hero-message{
+    background-color: white;
+    color: black;
+    height: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.80rem;
+    width: 80%;
+    margin-bottom: 19px;
+}
+.categories {
+    text-align: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.categories h2 {
+    font-size: 2rem;
+    margin-bottom: 30px;
+}
+.categories-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+.category-card {
+    background-color: #fff;
+    border-radius: 30%;
+    width: 150px;
+    height: 150px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.2s ease-in-out;
+    cursor: pointer;
+    text-align: center;
+    padding: 10px;
+}
+.category-card:hover {
+    transform: translateY(-5px);
+}
+.category-card img {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-bottom: 10px;
+}
+.category-card p {
+    font-size: 0.9rem;
+    margin: 0;
+}
+.category-card a{
+  font-size: 10px;
+  text-align: center;
+  margin-top: 10px;
+  text-decoration: none;
+  color: black;
+}
+         .products {
+        display: flex;
+        justify-content: center;
+        gap: 10px;
+        margin-top:3%;
+        flex-wrap: wrap;
+         }
+  .card {
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  width: 180px;
+  padding: 15px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+     }
+     .card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+     }
+      .card img {
+        width: 100%;
+        height: 60%;
+        object-fit: cover;
+        border-radius: 6px;
+       }
+    .card h3{
+        margin: 10px 0 5px;
+        font-size: 13px;
+        text-align: center;
+        color: rgb(109, 97, 97);
+        font-weight: "book";
+       }
+     .star {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: #388e3c;   
+        color: #fff;
+        font-weight: bold;
+        font-size: 12px;
+        width: 50px;           
+        height: 22px;          
+        border-radius: 50px;  
+        gap: 4px;              
+        margin: 5px auto;
+      }
+     .star i {
+       color: #fff;
+       font-size: 12px;
+      }
+     .star span {
+       font-size: 12px;
+     }
+     .price {
+        font-weight: bold;
+        margin: 3px 3px;
+        font-size: 12px;
+        text-align: center;
+        display: flex;
+        align-items:center;
+        justify-content: center;
+        gap: 2px;
+       }
+      .card button {
+        width:100%;
+        margin-top: 10px;
+        padding: 8px 15px;
+        background: #d6336c;
+        color: white;
+        border: none;
+        border-radius: 10px;
+        cursor: pointer;
+        font-size: 10px;
+        transition: transform 0.2s ease;
+       }
+      .card button:hover{
+       transform: scale(1.05);
+       }
+    </style>
+</head>
+<body>
+<header>
+ <div class="navbar">
+  <div class="nav-left"></div>
+  <div class="nav-center">
+    <div class="nav-logo border">
+      <div class="logo"></div></div>
+    <div class="nav-search">
+      <input type="text" placeholder="Search With Diva">
+      <button class="search-btn">
+        <i class="fa-solid fa-magnifying-glass"></i></button></div>
+    <div class="log-ico">
+      <a href="7login.html">LOGIN</a></div>
+    <div class="nav-icons">
+     <a href="add to cart.html"> <i class="fa-solid fa-cart-shopping"></i></a>
+    </div></div></div>
+</header>
+<!-- backgaround image -->
+<div class="hero-section">
+  <div class="hero-message">
+    <p>You are on diva com. also shop on diva to find new trendy indian cloths and footwer,bags </p>
+  </div>
+</div>
+<!-- categories section -->
+<section class="categories">
+        <h2>Categories</h2>
+        <div class="categories-container">
+            <div class="category-card">
+                <img src="project pictures ad_web\images (27).jpeg" alt="saree"/>
+                <p>SAREES</p>
+                <a href="sarees.html">SEE MORE</a></div>
+            <div class="categories-container">
+            <div class="category-card">
+                <img src="pictures\lehengas6.jpg" alt="lehenga"/>
+                <p>LEHENGAS</p>
+                <a href="Lehenga.html">SEE MORE</a></div>
+            <div class="categories-container">
+            <div class="category-card">
+                <img src="pictures\Kurtis1.jpg" alt="kurti"/>
+                <p>KURTIS</p>
+                <a href="kurtis.html">SEE MORE</a>
+              </div>
+            </div>
+            </section>
+  <!-- radom images  -->
+    <div class="products">
+    <div class="card">
+      <img src="project pictures ad_web\kurtis.jpg" alt="Kurti">
+      <h3>Kurtis with Pants</h3>
+      <div class="star"><i class="fa-solid fa-star"></i><span>5.1</span></div>
+      <p class="price"><i class="fa-solid fa-indian-rupee-sign">900</i></p>
+      <a href="see details_kurti.html"><button>See Details</button></a>
+    </div>
+    <div class="card">
+      <img src="pictures\saree5.jpg" alt="Saree">
+      <h3> New Trendy Saree</h3>
+      <div class="star"><i class="fa-solid fa-star"></i><span>4.1</span></div>
+      <p class="price"><i class="fa-solid fa-indian-rupee-sign">350</i></p>
+      <button>See Details</button>
+    </div>
+    <div class="card">
+      <img src="pictures\lehengas5.jpg" alt="lehenga">
+      <h3>Elegant Designer Lehenga</h3>
+      <div class="star"><i class="fa-solid fa-star"></i><span>4.1</span></div>
+      <P class="price"><i class="fa-solid fa-indian-rupee-sign">600</i></p>
+      <button>See Details</button>
+    </div>
+    <div class="card">
+      <img src="project pictures ad_web\p.webp" alt="Kurti">
+      <h3>Fashionable Kurti</h3>
+      <div class="star"><i class="fa-solid fa-star"></i><span>4.1</span></div>
+      <p class="price"><i class="fa-solid fa-indian-rupee-sign">700</i></p>
+      <button>See Details</button>
+      <p class="rating"></p>
+    </div>
+     <!-- 2 -->
+    <div class="card">
+      <img src="project pictures ad_web\download (2).jpeg" alt="Kurti">
+      <h3> Short Kurtis</h3>
+      <div class="star"><i class="fa-solid fa-star"></i><span>4.5</span></div>
+      <p class="price"><i class="fa-solid fa-indian-rupee-sign">450</i></p>
+      <button>See Details</button>
+    </div>
+     <div class="card">
+      <img src="project pictures ad_web\Pink-silk-ghagra-choli-5011.jpg" alt="Kurti">
+      <h3>Elegant Lehnga</h3>
+      <div class="star"><i class="fa-solid fa-star"></i><span>3.3</span></div>
+      <p class="price"><i class="fa-solid fa-indian-rupee-sign">1999</i></p>
+      <button>See Details</button>
+    </div>
+     <div class="card">
+      <img src="pictures\sarees7.jpg" alt="Kurti">
+      <h3>Simple Saree</h3>
+      <div class="star"><i class="fa-solid fa-star"></i><span>3.1</span></div>
+      <p class="price"><i class="fa-solid fa-indian-rupee-sign">650</i></p>
+      <button>See Details</button>
+    </div>
+     <div class="card">
+      <img src="pictures\kurti5.jpg" alt="Kurti">
+      <h3>beautiful kurta set  </h3>
+      <div class="star"><i class="fa-solid fa-star"></i><span>4.5</span></div>
+      <p class="price"><i class="fa-solid fa-indian-rupee-sign">1000</i></p>
+      <button>See Details</button>
+    </div>
+    <!-- 3 -->
+    <div class="card">
+      <img src="pictures\saree2.jpg" alt="Kurti">
+      <h3>Green Paithani</h3>
+      <div class="star"><i class="fa-solid fa-star"></i><span>2.4</span></div>
+      <p class="price"><i class="fa-solid fa-indian-rupee-sign">999</i></p>
+      <button>See Details</button>
+    </div>
+    <div class="card">
+      <img src="pictures\lehengas1.jpg" alt="lehenga">
+      <h3>Trendy New Lehenga</h3>
+      <div class="star"><i class="fa-solid fa-star"></i><span>4.3</span></div>
+      <p class="price"><i class="fa-solid fa-indian-rupee-sign">250</i></p>
+      <button>See Details</button>
+    </div>
+    <div class="card">
+      <img src="pictures\kurti3.jpg" alt="Kurti">
+      <h3>Atractive kurti</h3>
+      <div class="star"><i class="fa-solid fa-star"></i><span>3.2</span></div>
+      <p class="price"><i class="fa-solid fa-indian-rupee-sign">1000</i></p>
+      <button>See Details</button>
+    </div>
+    <div class="card">
+      <img src="project pictures ad_web\download (1).jpeg" alt="Kurti">
+      <h3>Short Kurti</h3>
+      <div class="star"><i class="fa-solid fa-star"></i><span>5.1</span></div>
+      <p class="price"><i class="fa-solid fa-indian-rupee-sign">750</i></p>
+      <button>See Details</button>
+    </div>
+   <!-- 4 -->
+    <div class="card">
+      <img src="pictures\project pictures ad_web\download (9).jpeg" alt="saree">
+      <h3>Marun Plain Saree</h3>
+      <div class="star"><i class="fa-solid fa-star"></i><span>4.1</span></div>
+      <p class="price"><i class="fa-solid fa-indian-rupee-sign">485</i></p>
+      <button>See Details</button>
+    </div>
+    <div class="card">
+      <img src="pictures\saree1.jpg" alt="saree">
+      <h3>New Collection Saree</h3>
+      <div class="star"><i class="fa-solid fa-star"></i><span>3.5</span></div>
+      <p class="price"><i class="fa-solid fa-indian-rupee-sign">995</i></p>
+      <button>See Details</button>
+    </div>
+   <div class="card">
+      <img src="pictures\lehanga3.jpg" alt="lehenga">
+      <h3>Attractive lehenga</h3>
+      <div class="star"><i class="fa-solid fa-star"></i><span>2.1</span></div>
+      <p class="price"><i class="fa-solid fa-indian-rupee-sign">160</i></p>
+      <button>See Details</button>
+    </div>
+    <div class="card">
+      <img src="pictures\kurti5.jpg" alt="Kurti">
+      <h3>Fabulous Kurti</h3>
+      <div class="star"><i class="fa-solid fa-star"></i><span>4.1</span></div>
+      <p class="price"><i class="fa-solid fa-indian-rupee-sign">500</i></p>
+      <button>See Details</button>
+    </div>
+  </div>
+</body>
+</html>
+
+ 
+
+
+
+
+ 
+  
+
+ 

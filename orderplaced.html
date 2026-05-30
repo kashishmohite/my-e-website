@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ORDER PLACED SUCCESSFULLY</title>
+  <style>
+body {  
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #e28418, #f0e087);
+  font-family: 'Poppins', sans-serif;
+  overflow: hidden;
+}
+.success-container {
+  text-align: center;
+  animation: fadeIn 0.8s ease;
+}
+.popup {
+  position: relative;
+  width: 480px;
+  padding: 50px 60px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+  animation: popIn 0.6s ease;
+  color: white;
+  overflow: hidden;
+  height:480px ;
+}
+.popup::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: url("WhatsApp Image 2025-07-17 at 8.06.23 AM.jpeg") center/cover no-repeat;
+  filter: brightness(0.65);
+  z-index: -1;
+  border-radius: 20px;
+  opacity: 0.8;
+}
+.star-circle {
+  position: relative;
+  width: 140px;
+  height: 140px;
+  margin: 0 auto 50px;
+  border-radius: 50%;
+  background: radial-gradient(circle at center, #c8eefa 60%, #f1f1f1 100%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 0 25px rgba(255, 255, 255, 0.6);
+  animation: glow 2s infinite ease-in-out;
+   margin-top: 15%;
+}
+.star-circle::before {
+  content: "";
+  position: absolute;
+  width: 180%;
+  height: 180%;
+  background: radial-gradient(circle, rgba(255,255,255,0.4), transparent 70%);
+  border-radius: 50%;
+  animation: sparkle 3s infinite ease-in-out;
+}
+.checkmark {
+  font-size: 55px;
+  color: #173a02;
+  font-weight: bold;
+  animation: tickPop 0.5s ease-in-out;
+}
+h1 {
+  color: #ffffff;
+  margin-top: 70px;
+  font-size: 30px;
+  text-shadow: 0 2px 5px rgba(0,0,0,0.4);
+}
+p {
+  color: #f1f1f1;
+  font-size: 15px;
+  margin: 15px 0 30px;
+  text-shadow: 0 2px 5px rgba(0,0,0,0.4);
+}
+.btn {
+  background: #4ca331;
+  color: white;
+  padding: 12px 25px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 600;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  transition: 0.3s;
+}
+.btn:hover {
+  background: #346b07;
+  transform: scale(1.05);
+}
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes popIn {
+  from { transform: scale(0.7); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+@keyframes glow {
+  0%, 100% { box-shadow: 0 0 10px rgba(255,255,255,0.6); }
+  50% { box-shadow: 0 0 10px rgba(255,255,255,0.9); }
+}
+@keyframes sparkle {
+  0%, 100% { transform: rotate(0deg) scale(1); opacity: 1; }
+  50% { transform: rotate(180deg) scale(1.2); opacity: 0.7; }
+}
+@keyframes tickPop {
+  0% { transform: scale(0); }
+  100% { transform: scale(1); }
+}
+  </style>
+</head>
+<body>
+  <div class="success-container">
+    <div class="popup">
+      <div class="star-circle">
+        <div class="checkmark">✔</div>
+      </div>
+      <h1>Order Placed Successfully!</h1>
+      <p>Your order has been confirmed and will be delivered soon.</p>
+      <a href="8project.html" class="btn">Continue Shopping</a></div></div>
+</body>
+</html>

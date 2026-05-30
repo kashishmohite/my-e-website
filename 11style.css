@@ -1,0 +1,252 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+.navbar {
+  height: 80px;
+  background-color: rgb(228, 217, 217);
+  display: flex;
+  align-items: center;
+  padding: 0 15px;
+}
+.nav-left {
+  flex: 0;
+}
+/* Center */
+.nav-center {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex: 1;
+  justify-content: center;
+}
+.nav-logo {
+  height: 80px;
+  width: 100px;
+  
+}
+.logo {
+  background-image: url("WhatsApp_Image_2025-07-17_at_8.06.23_AM-removebg-preview.png");
+  background-size: cover;
+  background-position: center;
+  height: 80px;
+  width: 100px;
+  border-radius: 25%;
+}
+.border {
+  border: 2px solid transparent;
+}
+.border:hover {
+  border: 2px solid white;
+}
+.nav-search {
+  display: flex;
+  align-items: center;
+  background-color: white;
+  border-radius: 5px;
+  overflow: hidden;
+  width: 480px;
+}
+.nav-search input {
+  border: none;
+  padding: 8px;
+  flex: 1;
+  outline: none;
+}
+.search-btn {
+  background-color: orange;
+  border: none;
+  padding: 8px 12px;
+  cursor: pointer;
+  color: white;
+}
+ /* creat login  */
+ .log-ico{
+    color: rgb(153, 0, 255);
+    text-shadow: 2px;
+    border: 2px solid transparent;
+    
+ }
+ .log-ico a{  
+    text-decoration: none;
+    color: rgb(55, 4, 240);
+     border: 2px solid white;
+     text-align: center;
+ }
+.nav-icons {
+  display: flex;
+  gap: 10px;             
+  align-items: center;
+  justify-content: flex-end;
+  font-size: 20px;
+  color: rgb(0, 0, 0);
+  cursor: pointer;
+}
+.nav-icons i:hover {
+  color: red;
+}
+.nav-icon a {
+  direction: none;
+  color: black;
+}
+.hero-section{
+  background-image: url("NEW\ STYLE.png");
+  background-size: cover;
+  height: 189px;
+  
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+
+
+}
+.hero-message{
+    background-color: white;
+    color: black;
+    height: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.80rem;
+    width: 80%;
+    margin-bottom: 19px;
+}
+.categories {
+    text-align: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.categories h2 {
+    font-size: 2rem;
+    margin-bottom: 30px;
+}
+.categories-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+.category-card {
+    background-color: #fff;
+    border-radius: 30%;
+    width: 150px;
+    height: 150px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.2s ease-in-out;
+    cursor: pointer;
+    text-align: center;
+    padding: 10px;
+}
+.category-card:hover {
+    transform: translateY(-5px);
+}
+.category-card img {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-bottom: 10px;
+}
+.category-card p {
+    font-size: 0.9rem;
+    margin: 0;
+}
+.category-card a{
+  font-size: 10px;
+  text-align: center;
+  margin-top: 10px;
+  text-decoration: none;
+  color: black;
+}
+ /* product images random */
+         .products {
+        display: flex;
+        justify-content: center;
+        gap: 10px;
+        margin-top:3%;
+        flex-wrap: wrap;
+         }
+.card {
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  width: 180px;
+  padding: 15px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+}
+      .card img {
+        width: 100%;
+        height: 60%;
+        object-fit: cover;
+        border-radius: 6px;
+       }
+
+      .card h3{
+        
+        margin: 10px 0 5px;
+        font-size: 13px;
+        text-align: center;
+        color: rgb(109, 97, 97);
+        font-weight: "book";
+       }
+  .star {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #388e3c;   
+  color: #fff;
+  font-weight: bold;
+  font-size: 12px;
+  width: 50px;           
+  height: 22px;          
+  border-radius: 50px;  
+  gap: 4px;              
+  margin: 5px auto;
+}
+.star i {
+  color: #fff;
+  font-size: 12px;
+}
+.star span {
+  font-size: 12px;
+}
+     .price {
+        font-weight: bold;
+        margin: 3px 3px;
+        font-size: 12px;
+        text-align: center;
+        display: flex;
+        align-items:center;
+        justify-content: center;
+        gap: 2px;
+        
+       }
+      .card button {
+        width:100%;
+        margin-top: 10px;
+        padding: 8px 15px;
+        background: #d6336c;
+        color: white;
+        border: none;
+        border-radius: 10px;
+        cursor: pointer;
+        font-size: 10px;
+        transition: transform 0.2s ease;
+       }
+      .card button:hover{
+       transform: scale(1.05);
+       }

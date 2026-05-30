@@ -1,0 +1,108 @@
+body {
+   
+  margin: 0;
+  padding: 0;
+  background: url("WhatsApp Image 2025-07-17 at 8.06.23 AM.jpeg") center;
+ 
+}
+body::before {
+  content: "";
+  position: fixed; /* fixed makes overlay cover full page */
+  top: 0;
+  left: 0;
+  opacity: 0.6;
+  width: 100%;
+  height: 100%;
+  background-color: rgb(255, 253, 253); /* 0.4 = 40% opacity */
+  z-index: -1; /* keeps it behind all content */
+}
+  
+
+
+.container {
+  width: 90%;
+  max-width: 700px;
+  margin: 40px auto;
+  background: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+.font{
+  font-size: 20px;
+  
+}
+
+h1 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 25px;
+}
+
+.section {
+  margin-bottom: 30px;
+}
+
+h2 {
+  color: #222;
+  border-bottom: 2px solid #007bff;
+  padding-bottom: 5px;
+  margin-bottom: 15px;
+
+}
+
+.order-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.order-item img {
+  border-radius: 10px;
+  height: 350px;
+}
+
+.total {
+  text-align: right;
+  font-size: 18px;
+  color: #e91e63;
+  margin-top: 10px;
+}
+
+form input {
+  display: block;
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  
+}
+
+.payment-options {
+  margin-left: 10px;
+  line-height: 1.8;
+}
+
+.btn {
+  display: block;
+  width: 100%;
+  background: #007bff;
+  color: #fff;
+  font-size: 20px;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+ text-decoration: none;
+ text-align: center;
+  
+}
+
+.btn:hover {
+  background: #0056b3;
+}
+
+
